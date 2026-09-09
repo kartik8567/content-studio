@@ -1,12 +1,14 @@
 # Content Studio
 
-A social-content production tool for a B2B marketing team, built as a self-contained
-Next.js app. Plan a carousel, write and lint the caption against a brand voice
-spec, pick a theme, export the slides as PNG or PDF, schedule the post, then track
-the newsletter campaign that goes out beside it.
+A Next.js application for composing multi-slide documents and exporting them as
+image or PDF assets entirely in the browser — no server-side rendering service,
+no headless Chrome. Built around a swappable service layer, so the whole UI runs
+against fixtures today and a REST backend tomorrow without touching a component.
 
-No backend, no database, no auth — every screen runs off JSON fixtures behind a
-mock API layer, so the whole thing boots with `npm install && npm run dev`.
+The domain it happens to model is a content pipeline: compose a slide deck, lint
+the copy against a rules spec, theme it, export it, schedule it. The interesting
+parts are the client-side export pipeline, the readiness rules engine, and the
+data-flow contract that keeps the UI backend-agnostic.
 
 `Next.js 16` · `React 19` · `TypeScript (strict)` · `Tailwind v4` · `TanStack Query` · `DaisyUI`
 
