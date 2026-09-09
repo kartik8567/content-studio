@@ -1,0 +1,75 @@
+/* ============================================
+   SCROLLBAR STYLING - MINIMAL
+   ============================================ */
+
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: oklch(var(--b2));
+  border-radius: var(--radius-sm);
+}
+
+::-webkit-scrollbar-thumb {
+  background: oklch(var(--bc) / 0.3);
+  border-radius: var(--radius-sm);
+  border: 2px solid oklch(var(--b2));
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: oklch(var(--bc) / 0.4);
+}
+
+/* Animations — see animations.css */
+
+/* ============================================
+   LAYOUT TOKENS
+   ============================================ */
+
+/* Daily plan canvas — accounts for page header (104px) + bottom padding (24px) */
+.dt-daily-canvas { height: calc(100vh - 128px); }
+
+/* ============================================
+   VIRTUAL TOUR — v2 Design Tokens
+   ============================================ */
+
+.eyebrow {
+  font-size: 0.625rem;
+  font-weight: 900;
+  letter-spacing: 0.4em;
+  text-transform: uppercase;
+  font-family: ui-monospace, SFMono-Regular, monospace;
+}
+.eyebrow::before {
+  content: '';
+  display: inline-block;
+  width: 18px;
+  height: 1px;
+  background: currentColor;
+  margin-right: 10px;
+  vertical-align: middle;
+  opacity: 0.45;
+}
+
+.hex-grid {
+  background-image:
+    radial-gradient(circle, rgba(255,255,255,0.07) 1px, transparent 1px),
+    radial-gradient(circle, rgba(255,255,255,0.07) 1px, transparent 1px);
+  background-size: 28px 48px, 28px 48px;
+  background-position: 0 0, 14px 24px;
+}
+
+.dot-grid-light {
+  background-image: radial-gradient(#000 1px, transparent 1px);
+  background-size: 24px 24px;
+}
+
+.card-lift {
+  transition: transform 0.22s ease, box-shadow 0.22s ease, border-color 0.22s ease;
+}
+.card-lift:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 10px 32px rgba(0, 41, 255, 0.12);
+}

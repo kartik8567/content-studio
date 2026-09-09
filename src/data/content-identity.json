@@ -1,0 +1,224 @@
+{
+  "rows": [
+    {
+      "id": 301,
+      "orgId": "org-demo-1",
+      "offeringId": 1,
+      "elementKey": "brand_voice",
+      "content": {
+        "toneDescriptors": ["direct", "numerate", "workshop-floor", "respectful of the owner"],
+        "stance": "We write as an operator talking to an operator. Every claim carries a number or a named mechanism.",
+        "doList": [
+          "Lead with the reader's P&L, not our method",
+          "Use rupee figures and shop-floor units (hours, PPM, setups)",
+          "Name the trade-off the owner is actually weighing"
+        ],
+        "dontList": [
+          "No motivational filler or hustle language",
+          "No jargon the owner would not use on the floor",
+          "Never shame the reader's current practice"
+        ],
+        "registerRules": [
+          "Second person for the reader, first person plural for Northwind",
+          "Short declarative sentences; one idea per slide"
+        ],
+        "forbiddenPatterns": {
+          "words": ["synergy", "disrupt", "game-changer", "unlock"],
+          "phrases": ["in today's fast-paced world", "take it to the next level"],
+          "structures": ["rhetorical question stacks", "exclamation marks"]
+        },
+        "lengthNorms": "Carousel body text 30 words max per slide; newsletter sections 120 words max.",
+        "source": "Brand voice workshop, Jun 2026"
+      },
+      "vLevel": "V5",
+      "status": "active",
+      "version": 2,
+      "updatedAt": "2026-07-15T10:30:00.000Z"
+    },
+    {
+      "id": 302,
+      "orgId": "org-demo-1",
+      "offeringId": 1,
+      "elementKey": "brand_voice",
+      "content": {
+        "toneDescriptors": ["direct", "numerate"],
+        "stance": "Operator-to-operator. First draft of the register rules.",
+        "doList": ["Lead with the reader's P&L"],
+        "dontList": ["No motivational filler"],
+        "registerRules": [],
+        "forbiddenPatterns": { "words": ["synergy"], "phrases": [], "structures": [] },
+        "lengthNorms": "",
+        "source": "Brand voice workshop, Jun 2026"
+      },
+      "vLevel": "V5",
+      "status": "superseded",
+      "version": 1,
+      "updatedAt": "2026-06-20T09:00:00.000Z"
+    },
+    {
+      "id": 303,
+      "orgId": "org-demo-1",
+      "offeringId": 1,
+      "elementKey": "vocabulary",
+      "content": {
+        "preferredTerms": [
+          { "term": "owner-led SME", "useInstead": "small business" },
+          { "term": "operating engine", "useInstead": "operations" },
+          { "term": "niche leader", "useInstead": "niche leader" },
+          { "term": "job work", "useInstead": "contract manufacturing" }
+        ],
+        "bannedTerms": ["MSME uplift", "Industry 4.0 journey", "digital transformation"],
+        "frameworks": [
+          { "name": "Three Gates (own-product readiness)", "group": "growth" },
+          { "name": "Engine-Market-Moat", "group": "diagnostic" },
+          { "name": "Quotation Band Delegation", "group": "workflow" }
+        ],
+        "source": "Content identity sprint, Jul 2026"
+      },
+      "vLevel": "V5",
+      "status": "active",
+      "version": 1,
+      "updatedAt": "2026-07-02T12:00:00.000Z"
+    },
+    {
+      "id": 304,
+      "orgId": "org-demo-1",
+      "offeringId": 1,
+      "elementKey": "messaging_pillars",
+      "content": {
+        "pillars": [
+          {
+            "name": "Measure before machinery",
+            "claim": "Most capacity problems are measurement problems; buy visibility before you buy machines.",
+            "whyItMatters": "Capex is the owner's default reflex; we reposition diagnosis as the cheaper first step.",
+            "proofTags": ["oee-cohort-fy26"],
+            "exampleAngle": "The Rs 2.4 crore leak on your shop floor"
+          },
+          {
+            "name": "Evidence sells exports",
+            "claim": "Published quality data, not capability lists, gets Indian SMEs onto European shortlists.",
+            "whyItMatters": "Export ambition is high; the gap is credibility artefacts, not capability.",
+            "proofTags": ["export-seven-of-forty"],
+            "exampleAngle": "Why German buyers shortlist SMEs that publish specs"
+          },
+          {
+            "name": "Delegation is a system",
+            "claim": "Owner bottlenecks dissolve when authority is delegated as bands and exceptions, not trust.",
+            "whyItMatters": "Owners fear losing control; bands give control a shape they can accept.",
+            "proofTags": ["quote-tat-audits"],
+            "exampleAngle": "Five approvals, one Excel"
+          }
+        ],
+        "source": "Content identity sprint, Jul 2026"
+      },
+      "vLevel": "V5",
+      "status": "active",
+      "version": 1,
+      "updatedAt": "2026-07-02T12:05:00.000Z"
+    },
+    {
+      "id": 305,
+      "orgId": "org-demo-1",
+      "offeringId": 1,
+      "elementKey": "personas",
+      "content": {
+        "personas": [
+          {
+            "name": "Second-generation owner",
+            "role": "MD of a Rs 30-80 crore manufacturing SME",
+            "theJob": "Prove the family business can grow beyond the founder's order book",
+            "pains": ["owner-approval bottlenecks", "flat export enquiries", "senior staff attrition"],
+            "triggers": ["lost a repeat order to a documented competitor", "audit failure", "capex decision pending"],
+            "language": ["order book", "job work", "our people", "margin"],
+            "say": ["Your quality record is a sales asset"],
+            "avoid": ["startup metaphors", "casual tone", "acronyms without expansion"]
+          },
+          {
+            "name": "Professional plant head",
+            "role": "Hired operations lead reporting to the owner family",
+            "theJob": "Show measurable improvement without overstepping the family",
+            "pains": ["authority without ownership", "data lives in registers", "firefighting culture"],
+            "triggers": ["monthly review gone bad", "new export audit scheduled"],
+            "language": ["OEE", "TAT", "PPM", "shift plan"],
+            "say": ["Make the number argue for you"],
+            "avoid": ["owner-bashing", "consultant speak"]
+          }
+        ],
+        "source": "Persona interviews, cohort FY26"
+      },
+      "vLevel": "V5",
+      "status": "active",
+      "version": 1,
+      "updatedAt": "2026-07-02T12:10:00.000Z"
+    },
+    {
+      "id": 306,
+      "orgId": "org-demo-1",
+      "offeringId": 1,
+      "elementKey": "pains_objections",
+      "content": {
+        "ownedPains": [
+          "Quotes die waiting for the owner's signature",
+          "Downtime hides in changeovers nobody logs",
+          "Export enquiries stall at the credibility check"
+        ],
+        "objections": [
+          {
+            "objection": "We tried consultants; reports changed nothing.",
+            "rebuttal": "The diagnostic is run by your people with our instruments; the output is a working measurement habit, not a report.",
+            "proofTag": "oee-cohort-fy26"
+          },
+          {
+            "objection": "My customers don't ask for published specs.",
+            "rebuttal": "Your current customers don't. The German shortlist you are not on does.",
+            "proofTag": "export-seven-of-forty"
+          }
+        ],
+        "source": "Sales call notes, Q1 FY27"
+      },
+      "vLevel": "V5",
+      "status": "active",
+      "version": 1,
+      "updatedAt": "2026-07-02T12:15:00.000Z"
+    },
+    {
+      "id": 307,
+      "orgId": "org-demo-1",
+      "offeringId": 1,
+      "elementKey": "story_bank",
+      "content": {
+        "stories": [
+          {
+            "type": "case",
+            "headline": "Belgaum fastener maker halves re-quote time by cataloguing tooling",
+            "detail": "1,140 fixtures and 3,600 CNC programs documented in a quarter; repeat-part quotes now go out same-day.",
+            "source": "Cohort member, anonymised",
+            "tags": ["moat", "tooling"],
+            "channels": ["carousel", "newsletter"]
+          },
+          {
+            "type": "stat",
+            "headline": "61% average OEE across 14 owner-led machine shops",
+            "detail": "Measured in the FY26 diagnostic cohort across Pune and Rajkot; world-class benchmark is 85%.",
+            "source": "operations diagnostic, FY26",
+            "tags": ["engine", "oee-cohort-fy26"],
+            "channels": ["carousel", "newsletter", "sales-deck"]
+          },
+          {
+            "type": "founder",
+            "headline": "The 11-day quote that lost a 4-day buyer",
+            "detail": "A cohort founder traced a lost export order to quote TAT; delegating a price band cut TAT to 2 days.",
+            "source": "Workflow audits, FY26",
+            "tags": ["workflow", "quote-tat-audits"],
+            "channels": ["carousel"]
+          }
+        ],
+        "source": "Story bank build, Jul 2026"
+      },
+      "vLevel": "V5",
+      "status": "active",
+      "version": 1,
+      "updatedAt": "2026-07-02T12:20:00.000Z"
+    }
+  ]
+}

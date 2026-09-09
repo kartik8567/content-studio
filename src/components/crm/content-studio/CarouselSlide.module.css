@@ -1,0 +1,255 @@
+/* Carousel slide renderer — the approved Content Studio template, at the platform brand blue #0033ff.
+   Authored at a fixed canvas (432 wide); the viewer scales it to fit. IG = 4:5, LI = 1:1.
+
+   Palette: colors flow from three custom properties set on .slide (default = brand blue).
+   A carousel's theme token is stamped as [data-palette="…"] on the root and overrides them.
+   All hex lives here (Design Surface Law); TypeScript only passes the token. */
+
+.slide {
+  --accent: #0033ff;       /* accent on the paper (white) surface */
+  --accent-navy: #3b82f6;  /* accent on the dark surface */
+  --surface-dark: #020617; /* the dark ("navy") surface background */
+  /* Paper-surface tokens. The brand palettes leave these at their defaults;
+     the aesthetic palettes below repaint the paper as well as the accent,
+     which is what makes them read as distinct looks rather than recolours. */
+  --paper-bg: #ffffff;
+  --paper-ink: #14161c;
+  --paper-border: #e8e8ea;
+  --muted: #555a65;        /* body copy on paper */
+  --faint: #9aa0ab;        /* numbers, labels, citations */
+  --rule: #ececee;         /* hairlines between steps */
+  --radius: 6px;
+
+  position: relative;
+  width: 432px;
+  height: 540px;
+  border-radius: var(--radius);
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  padding: 40px 36px;
+  font-family: var(--font-carousel), "Inter", system-ui, -apple-system, sans-serif;
+  box-sizing: border-box;
+}
+.slide * { box-sizing: border-box; }
+.li { height: 432px; padding: 32px 32px; }
+
+.paper { background: var(--paper-bg); color: var(--paper-ink); border: 1px solid var(--paper-border); }
+.navy { background: var(--surface-dark); color: #ffffff; }
+
+/* ── Brand palettes ─────────────────────────────────────────────────────────
+   Accent-only recolours on the white paper surface. `blue` is the .slide
+   default and therefore has no block of its own. */
+.slide[data-palette="emerald"] { --accent: #059669; --accent-navy: #34d399; --surface-dark: #04140d; }
+.slide[data-palette="violet"]  { --accent: #7c3aed; --accent-navy: #a78bfa; --surface-dark: #140524; }
+.slide[data-palette="amber"]   { --accent: #d97706; --accent-navy: #fbbf24; --surface-dark: #1a1103; }
+.slide[data-palette="rose"]    { --accent: #e11d48; --accent-navy: #fb7185; --surface-dark: #1a0510; }
+.slide[data-palette="slate"]   { --accent: #475569; --accent-navy: #94a3b8; --surface-dark: #0b0f16; }
+
+/* ── Aesthetic palettes ─────────────────────────────────────────────────────
+   These repaint the paper surface too — background, ink, hairlines and the
+   muted/faint text ramp — so each reads as a distinct look rather than a
+   recoloured accent. Still tokens only: TypeScript passes the key, every
+   value lives here. */
+
+/* Oxblood and brass on parchment; the library-stack look. */
+.slide[data-palette="dark_academia"] {
+  --accent: #7f1d1d; --accent-navy: #d4a574; --surface-dark: #1c1512;
+  --paper-bg: #f4efe4; --paper-ink: #2b2118; --paper-border: #ddd2bd;
+  --muted: #5c4f3f; --faint: #8a7a63; --rule: #e3d9c6;
+}
+/* Japanese-Scandinavian: warm oat, charcoal, one clay accent. */
+.slide[data-palette="japandi"] {
+  --accent: #8a7f6d; --accent-navy: #cbbfa8; --surface-dark: #24211c;
+  --paper-bg: #f7f4ee; --paper-ink: #2e2b26; --paper-border: #e2ddd2;
+  --muted: #5f5a50; --faint: #9a9488; --rule: #e8e3d8;
+}
+/* Vintage space-programme: aged chart paper, deep-space navy, brass. */
+.slide[data-palette="astro_attic"] {
+  --accent: #b45309; --accent-navy: #7dd3fc; --surface-dark: #0d1b2a;
+  --paper-bg: #f0e9dd; --paper-ink: #1f2933; --paper-border: #d9cdb8;
+  --muted: #55606b; --faint: #8d9199; --rule: #e0d6c4;
+}
+/* Porcelain blue and gold on ivory. */
+.slide[data-palette="chinoiserie"] {
+  --accent: #1e40af; --accent-navy: #93c5fd; --surface-dark: #10233f;
+  --paper-bg: #fdfbf5; --paper-ink: #1f2937; --paper-border: #e6dfcd;
+  --muted: #4b5563; --faint: #a3937a; --rule: #ece5d5;
+}
+/* Hard black on white, one shout of yellow, square corners. */
+.slide[data-palette="neo_brutalism"] {
+  --accent: #000000; --accent-navy: #facc15; --surface-dark: #000000;
+  --paper-bg: #ffffff; --paper-ink: #000000; --paper-border: #000000;
+  --muted: #1a1a1a; --faint: #000000; --rule: #000000; --radius: 0px;
+}
+/* Chrome-era magenta and cyan over deep purple. */
+.slide[data-palette="y2k_retro"] {
+  --accent: #d946ef; --accent-navy: #22d3ee; --surface-dark: #12002e;
+  --paper-bg: #f5f3ff; --paper-ink: #1e1b4b; --paper-border: #ddd6fe;
+  --muted: #4c1d95; --faint: #a78bfa; --rule: #e9e3ff;
+}
+/* Atomic age: rocket orange against a teal console. */
+.slide[data-palette="rocket_punk"] {
+  --accent: #ea580c; --accent-navy: #2dd4bf; --surface-dark: #10201f;
+  --paper-bg: #f6f1e7; --paper-ink: #1c2b2a; --paper-border: #ddd3bf;
+  --muted: #4b5f5d; --faint: #8f9c96; --rule: #e6dccb;
+}
+/* Sage, cream and a soft green shade. */
+.slide[data-palette="cottagecore"] {
+  --accent: #6b8e5a; --accent-navy: #c9d8b6; --surface-dark: #2b3524;
+  --paper-bg: #fbf7ef; --paper-ink: #2f3325; --paper-border: #e5e0cf;
+  --muted: #5b6350; --faint: #9aa38c; --rule: #ece7d7;
+}
+/* Clay, stone and moss — imperfect, weathered, low contrast. */
+.slide[data-palette="wabi_sabi"] {
+  --accent: #8b6f57; --accent-navy: #c8b6a1; --surface-dark: #221d18;
+  --paper-bg: #f2eee7; --paper-ink: #33302b; --paper-border: #ded7cb;
+  --muted: #625c53; --faint: #9c948a; --rule: #e6dfd4;
+}
+/* High-contrast monochrome with a single blood-red accent. */
+.slide[data-palette="noir"] {
+  --accent: #b91c1c; --accent-navy: #ef4444; --surface-dark: #0a0a0a;
+  --paper-bg: #f5f5f4; --paper-ink: #0a0a0a; --paper-border: #d6d3d1;
+  --muted: #44403c; --faint: #9c9692; --rule: #e7e5e4;
+}
+/* Primary red and yellow, hard geometry. */
+.slide[data-palette="bauhaus"] {
+  --accent: #dc2626; --accent-navy: #fbbf24; --surface-dark: #111827;
+  --paper-bg: #fdfdfb; --paper-ink: #111827; --paper-border: #d1d5db;
+  --muted: #374151; --faint: #9ca3af; --rule: #e5e7eb;
+}
+/* Green optimism: leaf and sunlight. */
+.slide[data-palette="solarpunk"] {
+  --accent: #059669; --accent-navy: #fcd34d; --surface-dark: #0b2620;
+  --paper-bg: #f4fbf3; --paper-ink: #14281f; --paper-border: #cfe6d2;
+  --muted: #3f5f4d; --faint: #83a28d; --rule: #ddeede;
+}
+
+.rail { display: flex; justify-content: space-between; align-items: center; }
+.eyebrow {
+  font-size: 10.5px; font-weight: 700; letter-spacing: 0.15em; text-transform: uppercase;
+  color: var(--accent); display: flex; align-items: center; gap: 10px;
+}
+.eyebrow::before { content: ""; width: 22px; height: 2px; background: var(--accent); display: block; }
+.navy .eyebrow { color: #ffffff; }
+.navy .eyebrow::before { background: #ffffff; }
+.num { font-size: 11px; font-weight: 500; letter-spacing: 0.05em; color: var(--faint); font-variant-numeric: tabular-nums; }
+
+.main { flex: 1; display: flex; flex-direction: column; justify-content: center; padding: 20px 0; }
+
+.display { font-size: 39px; line-height: 1.07; letter-spacing: -0.025em; font-weight: 700; margin: 0; }
+.li .display { font-size: 31px; }
+.b { color: var(--accent-navy); }
+.paper .b { color: var(--accent); }
+.sub { font-size: 16.5px; line-height: 1.5; font-weight: 400; color: rgba(255,255,255,0.82); margin: 20px 0 0; max-width: 32ch; }
+.li .sub { font-size: 14px; }
+
+.point { font-size: 26px; line-height: 1.2; letter-spacing: -0.02em; font-weight: 700; margin: 0; }
+.li .point { font-size: 20.5px; }
+.say { font-size: 16.5px; line-height: 1.55; font-weight: 400; color: var(--muted); margin: 18px 0 0; }
+.li .say { font-size: 13.8px; }
+.navy .say { color: #a7adb6; }
+.say b { color: var(--paper-ink); font-weight: 600; }
+.navy .say b { color: #ffffff; }
+.src { font-size: 11px; font-weight: 400; color: var(--faint); margin: 20px 0 0; line-height: 1.5; }
+.li .src { font-size: 9.5px; }
+
+.stat { font-size: 88px; line-height: 0.86; font-weight: 800; letter-spacing: -0.045em; color: var(--accent); margin: 0; }
+.li .stat { font-size: 66px; }
+.statUnit { font-size: 42px; color: var(--faint); font-weight: 700; }
+.li .statUnit { font-size: 32px; }
+.statcap { font-size: 16.5px; line-height: 1.5; font-weight: 400; color: var(--muted); margin: 22px 0 0; max-width: 30ch; }
+.li .statcap { font-size: 14px; }
+
+.figs { display: flex; align-items: flex-start; gap: 22px; }
+.li .figs { gap: 14px; }
+.figN { font-size: 45px; font-weight: 800; letter-spacing: -0.03em; color: var(--paper-ink); line-height: 1; }
+.li .figN { font-size: 34px; }
+.figLast .figN { color: var(--accent); }
+.figL { font-size: 10px; font-weight: 600; letter-spacing: 0.1em; text-transform: uppercase; color: var(--faint); margin-top: 11px; }
+.arrow { font-size: 22px; color: var(--faint); margin-top: 8px; }
+.li .arrow { font-size: 18px; }
+
+.reflect { font-size: 27px; line-height: 1.26; letter-spacing: -0.02em; font-weight: 700; margin: 0; }
+.li .reflect { font-size: 21px; }
+
+.steps { margin: 0; padding: 0; list-style: none; }
+.stepItem { display: flex; gap: 16px; padding: 15px 0; border-bottom: 1px solid var(--rule); }
+.li .stepItem { padding: 9px 0; }
+.navy .stepItem { border-color: rgba(255,255,255,0.18); }
+.stepItem:last-child { border-bottom: none; }
+.stepI { font-size: 13px; font-weight: 700; color: var(--accent); flex: 0 0 auto; padding-top: 2px; font-variant-numeric: tabular-nums; }
+.navy .stepI { color: #ffffff; }
+.stepMark { color: var(--paper-ink); }
+.navy .stepMark { color: #ffffff; }
+.stepT { font-size: 16px; line-height: 1.45; font-weight: 400; color: var(--muted); }
+.li .stepT { font-size: 13.8px; }
+.navy .stepT { color: #a7adb6; }
+.stepT b { color: var(--paper-ink); font-weight: 600; }
+.navy .stepT b { color: #ffffff; }
+
+.ctaH { font-size: 29px; line-height: 1.14; letter-spacing: -0.02em; font-weight: 800; margin: 0; }
+.li .ctaH { font-size: 24px; }
+.ctaLink {
+  display: inline-flex; align-items: center; gap: 9px; font-size: 12px; font-weight: 700;
+  letter-spacing: 0.08em; text-transform: uppercase; color: #ffffff; background: var(--accent);
+  border-radius: var(--radius); padding: 14px 20px; margin-top: 26px;
+}
+
+.endmark { margin: auto 0; }
+.logo { font-size: 34px; font-weight: 800; letter-spacing: -0.03em; }
+.li .logo { font-size: 28px; }
+.logoB { color: var(--accent-navy); }
+.tl { font-size: 16.5px; font-weight: 400; color: rgba(255,255,255,0.85); margin: 16px 0 0; line-height: 1.5; max-width: 28ch; }
+.li .tl { font-size: 14px; }
+
+/* ── Layout axis ────────────────────────────────────────────────────────────
+   Independent of palette: [data-palette] sets colour, [data-layout] sets
+   decoration and type scale. No layout attribute renders `standard`, which is
+   everything above. Layout tokens live in lib/content-studio/themes.ts. */
+
+/* watermark — an oversized wordmark ghosted behind the content well. Rendered
+   type, not an image asset, so it survives the PNG/PDF capture unchanged. */
+.watermark {
+  display: none;
+  position: absolute;
+  left: -6%;
+  bottom: 3%;
+  font-size: 132px;
+  font-weight: 800;
+  letter-spacing: -0.04em;
+  line-height: 1;
+  white-space: nowrap;
+  pointer-events: none;
+  user-select: none;
+}
+.li .watermark { font-size: 104px; }
+.slide[data-layout="watermark"] .watermark { display: block; }
+.paper[data-layout="watermark"] .watermark { color: rgba(20, 22, 28, 0.055); }
+.navy[data-layout="watermark"] .watermark { color: rgba(255, 255, 255, 0.06); }
+/* lift the real content above the mark */
+.slide[data-layout="watermark"] .rail,
+.slide[data-layout="watermark"] .main,
+.slide[data-layout="watermark"] .foot { position: relative; z-index: 1; }
+
+/* minimal — strip the chrome, widen the margins, let the type carry the slide. */
+.slide[data-layout="minimal"] { padding: 56px 48px; }
+.li[data-layout="minimal"] { padding: 44px 40px; }
+.slide[data-layout="minimal"] .eyebrow,
+.slide[data-layout="minimal"] .dots { display: none; }
+.slide[data-layout="minimal"] .rail { justify-content: flex-end; }
+.slide[data-layout="minimal"] .display { font-size: 44px; }
+.slide[data-layout="minimal"] .point { font-size: 29px; }
+.slide[data-layout="minimal"] .reflect { font-size: 30px; }
+.li[data-layout="minimal"] .display { font-size: 35px; }
+.li[data-layout="minimal"] .point { font-size: 23px; }
+.li[data-layout="minimal"] .reflect { font-size: 24px; }
+
+.foot { display: flex; justify-content: space-between; align-items: center; }
+.wordmark { font-size: 10.5px; font-weight: 600; letter-spacing: 0.08em; color: var(--faint); }
+.navy .wordmark { color: rgba(255,255,255,0.7); }
+.dots { display: flex; gap: 6px; align-items: center; }
+.dot { width: 6px; height: 6px; border-radius: 50%; background: var(--paper-border); display: block; }
+.navy .dot { background: rgba(255,255,255,0.3); }
+.dotOn { background: var(--accent); }
+.navy .dotOn { background: var(--accent-navy); }

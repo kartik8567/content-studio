@@ -1,0 +1,14 @@
+/* ============================================
+   BUTTON STYLING
+   ============================================ */
+
+@utility btn {
+  @apply rounded-md;
+}
+
+.btn-sm {
+  height: 2.25rem !important;
+  min-height: 2.25rem !important;
+  padding: 0 1rem !important;
+  font-size: 0.875rem !important;
+}

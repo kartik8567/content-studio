@@ -1,0 +1,709 @@
+{
+  "carousels": [
+    {
+      "id": 1,
+      "orgId": "org-demo-1",
+      "companyId": 101,
+      "sourceRef": "hc-briefs/2026-08/engine.md",
+      "externalId": "mon-engine-oee-leak",
+      "title": "The Rs 2.4 Crore Leak on Your Shop Floor",
+      "day": "Mon",
+      "archetype": "engine",
+      "segment": "precision-machining",
+      "slides": {
+        "slides": [
+          {
+            "no": 1,
+            "type": "cover",
+            "surface": "navy",
+            "kicker": "Operating Engine",
+            "headline": "The Rs 2.4 crore leak on your shop floor",
+            "accent": "Rs 2.4 crore leak",
+            "body": "Most 40-crore machine shops lose a mid-size order book every year to unmeasured downtime.",
+            "source": null
+          },
+          {
+            "no": 2,
+            "type": "stat",
+            "surface": "paper",
+            "kicker": "The Number",
+            "headline": "61",
+            "accent": "%",
+            "body": "Average OEE we measured across 14 owner-led machine shops in Pune and Rajkot. World-class is 85.",
+            "source": "operations diagnostic, FY26 cohort"
+          },
+          {
+            "no": 3,
+            "type": "point",
+            "surface": "paper",
+            "kicker": "The Pattern",
+            "headline": "Downtime hides in changeovers, not breakdowns",
+            "accent": "changeovers",
+            "body": "Breakdowns get logged because the machine stops. Changeovers get absorbed because the operator stays busy. Busy is not the same as producing.",
+            "source": null
+          },
+          {
+            "no": 4,
+            "type": "figs",
+            "surface": "paper",
+            "kicker": "The Leak, Itemised",
+            "headline": null,
+            "accent": null,
+            "body": "Setup time, idle spindles and rework compound quietly. This is one 3-shift CNC line, one year.",
+            "source": "Composite from cohort diagnostics",
+            "figs": [
+              { "n": "38 hrs", "l": "setup / month" },
+              { "n": "9%", "l": "rework" },
+              { "n": "Rs 2.4 Cr", "l": "capacity lost / yr" }
+            ]
+          },
+          {
+            "no": 5,
+            "type": "steps",
+            "surface": "paper",
+            "kicker": "This Week",
+            "headline": null,
+            "accent": null,
+            "body": null,
+            "source": null,
+            "steps": [
+              { "i": "01", "t": "Log every stop over 5 minutes for one machine, one week. Paper is fine.", "mark": false },
+              { "i": "02", "t": "Sort the stops into changeover, wait-for-material, wait-for-inspection.", "mark": false },
+              { "i": "!03", "t": "Fix the single biggest bucket first. Ignore the rest for now.", "mark": true }
+            ]
+          },
+          {
+            "no": 6,
+            "type": "reflect",
+            "surface": "navy",
+            "kicker": "Ask Yourself",
+            "headline": "If your best machine ran one extra hour a day, which order would you finally say yes to?",
+            "accent": "one extra hour",
+            "body": null,
+            "source": null
+          },
+          {
+            "no": 7,
+            "type": "cta",
+            "surface": "navy",
+            "kicker": "Go Deeper",
+            "headline": "Measure the engine before you buy the next machine",
+            "accent": null,
+            "body": "The operations diagnostic maps your real OEE in two weeks, with your own people.",
+            "source": null,
+            "cta": { "label": "Book the diagnostic" }
+          },
+          {
+            "no": 8,
+            "type": "end",
+            "surface": "navy",
+            "kicker": "Northwind",
+            "headline": "Northwind",
+            "accent": null,
+            "body": "Growth systems for mid-market manufacturers.",
+            "source": null
+          }
+        ]
+      },
+      "theme": "dark_academia",
+      "layout": null,
+      "status": "posted",
+      "platform": "both",
+      "formatIg": true,
+      "formatLi": true,
+      "postDate": "2026-08-03T00:00:00.000Z",
+      "scheduledOnPlatform": true,
+      "postUrlIg": "https://www.instagram.com/p/DEMOPOST0002/",
+      "postUrlLi": "https://www.linkedin.com/posts/northwind-growth_operating-engine-activity-7228104455213056000-Xq7d",
+      "caption": "Most 40-crore machine shops lose a mid-size order book every year, and none of it shows up in the P&L.\n\nWe sat with eleven shops in Pune and Rajkot. Average unmeasured downtime: 38 hours a month. At a Rs 4,200 per hour recovery rate, that is Rs 19 lakh a year on one machine line.\n\nThe leak is not the breakdown. It is the twenty minutes nobody logs.\n\nSwipe for the five places we found it hiding.",
+      "hashtags": ["operatingengine","shopfloor","precisionmachining","nicheleaders","manufacturingindia"],
+      "tags": [],
+      "source": "carousels-2026-08-week1.csv",
+      "sortOrder": 1,
+      "createdBy": "12",
+      "createdAt": "2026-07-28T06:10:00.000Z",
+      "updatedAt": "2026-08-03T09:00:00.000Z",
+      "deletedAt": null
+    },
+    {
+      "id": 2,
+      "orgId": "org-demo-1",
+      "companyId": null,
+      "sourceRef": "hc-briefs/2026-08/market.md",
+      "externalId": "tue-market-export-specs",
+      "title": "Why German Buyers Shortlist Indian SMEs That Publish Specs",
+      "day": "Tue",
+      "archetype": "market",
+      "segment": "export-manufacturing",
+      "slides": {
+        "slides": [
+          {
+            "no": 1,
+            "type": "cover",
+            "surface": "navy",
+            "kicker": "Market Access",
+            "headline": "German buyers shortlist suppliers who publish specs",
+            "accent": "publish specs",
+            "body": "A Mittelstand sourcing head reads your website before your sales deck. What does yours say?",
+            "source": null
+          },
+          {
+            "no": 2,
+            "type": "point",
+            "surface": "paper",
+            "kicker": "The Gap",
+            "headline": "Capability lists are not evidence",
+            "accent": "evidence",
+            "body": "\"We do VMC, HMC, and grinding\" tells a buyer nothing. Tolerance bands held over 12 months, PPM rejected, audit history — that is evidence.",
+            "source": null
+          },
+          {
+            "no": 3,
+            "type": "stat",
+            "surface": "paper",
+            "kicker": "The Number",
+            "headline": "7",
+            "accent": "of 40",
+            "body": "Exporting SMEs in our cohort who publish measurable quality data. All seven grew export revenue last year.",
+            "source": "customer cohort review, Mar 2026"
+          },
+          {
+            "no": 4,
+            "type": "steps",
+            "surface": "paper",
+            "kicker": "Publish This",
+            "headline": null,
+            "accent": null,
+            "body": null,
+            "source": null,
+            "steps": [
+              { "i": "01", "t": "One page per process: machine class, tolerance band, inspection method.", "mark": false },
+              { "i": "02", "t": "Last audit result, with the auditor named.", "mark": false },
+              { "i": "03", "t": "A rejected-PPM trend, even if imperfect. Honesty reads as competence.", "mark": false }
+            ]
+          },
+          {
+            "no": 5,
+            "type": "cta",
+            "surface": "navy",
+            "kicker": "Go Deeper",
+            "headline": "Turn your quality record into a sales asset",
+            "accent": null,
+            "body": null,
+            "source": null,
+            "cta": { "label": "Read the market note" }
+          },
+          {
+            "no": 6,
+            "type": "end",
+            "surface": "navy",
+            "kicker": "Northwind",
+            "headline": "Northwind",
+            "accent": null,
+            "body": "Growth systems for mid-market manufacturers.",
+            "source": null
+          }
+        ]
+      },
+      "theme": "japandi",
+      "layout": "watermark",
+      "status": "scheduled",
+      "platform": "linkedin",
+      "formatIg": false,
+      "formatLi": true,
+      "postDate": "2026-08-11T00:00:00.000Z",
+      "scheduledOnPlatform": false,
+      "postUrlIg": null,
+      "postUrlLi": null,
+      "caption": "A Mittelstand sourcing head reads your website before your sales deck.\n\nThree things they look for, in this order: material certifications, process capability with tolerances stated, and a named person to email. Most Indian supplier sites publish none of the three.\n\nPublishing specs is not marketing. It is how a buyer shortlists you without ever taking your call.",
+      "hashtags": ["marketaccess","exportreadiness","exportmanufacturing","nicheleaders"],
+      "tags": [],
+      "source": "carousels-2026-08-week2.csv",
+      "sortOrder": 2,
+      "createdBy": "12",
+      "createdAt": "2026-08-04T07:40:00.000Z",
+      "updatedAt": "2026-08-08T11:20:00.000Z",
+      "deletedAt": null
+    },
+    {
+      "id": 3,
+      "orgId": "org-demo-1",
+      "companyId": 105,
+      "sourceRef": "hc-briefs/2026-08/moat.md",
+      "externalId": "wed-moat-tooling-library",
+      "title": "Your Tooling Library Is a Moat - If You Document It",
+      "day": "Wed",
+      "archetype": "moat",
+      "segment": "precision-machining",
+      "slides": {
+        "slides": [
+          {
+            "no": 1,
+            "type": "cover",
+            "surface": "navy",
+            "kicker": "Moat",
+            "headline": "Your tooling library is a moat — if you document it",
+            "accent": "moat",
+            "body": "Twenty years of jigs, fixtures and programs. Priced at zero on your balance sheet.",
+            "source": null
+          },
+          {
+            "no": 2,
+            "type": "point",
+            "surface": "paper",
+            "kicker": "Why It Matters",
+            "headline": "A competitor can buy your machine. Not your setups.",
+            "accent": "Not your setups.",
+            "body": "The fixture that holds a thin-wall casting without chatter took your team 40 iterations. That knowledge lives in one fitter's head.",
+            "source": null
+          },
+          {
+            "no": 3,
+            "type": "figs",
+            "surface": "paper",
+            "kicker": "One Shop's Count",
+            "headline": null,
+            "accent": null,
+            "body": "A Belgaum fastener maker catalogued its accumulated tooling last quarter. The re-quote rate on repeat parts dropped by half.",
+            "source": "Cohort member, name withheld",
+            "figs": [
+              { "n": "1,140", "l": "fixtures" },
+              { "n": "3,600", "l": "cnc programs" },
+              { "n": "22 yrs", "l": "of iteration" }
+            ]
+          },
+          {
+            "no": 4,
+            "type": "reflect",
+            "surface": "navy",
+            "kicker": "Ask Yourself",
+            "headline": "If your senior-most setter retired on Friday, which parts could you no longer quote on Monday?",
+            "accent": "which parts",
+            "body": null,
+            "source": null
+          },
+          {
+            "no": 5,
+            "type": "end",
+            "surface": "navy",
+            "kicker": "Northwind",
+            "headline": "Northwind",
+            "accent": null,
+            "body": "Growth systems for mid-market manufacturers.",
+            "source": null
+          }
+        ]
+      },
+      "theme": "neo_brutalism",
+      "layout": "minimal",
+      "status": "ready",
+      "platform": null,
+      "formatIg": true,
+      "formatLi": true,
+      "postDate": null,
+      "scheduledOnPlatform": false,
+      "postUrlIg": null,
+      "postUrlLi": null,
+      "caption": "Twenty years of jigs, fixtures and programs, priced at zero on your balance sheet.\n\nA documented tooling library is the one asset a competitor cannot buy in six months. Start with the fifty tools that run eighty per cent of your orders.",
+      "hashtags": ["moat","toolroom","precisionmachining"],
+      "tags": [],
+      "source": "carousels-2026-08-week2.csv",
+      "sortOrder": 3,
+      "createdBy": "12",
+      "createdAt": "2026-08-05T09:15:00.000Z",
+      "updatedAt": "2026-08-07T14:30:00.000Z",
+      "deletedAt": null
+    },
+    {
+      "id": 4,
+      "orgId": "org-demo-1",
+      "companyId": null,
+      "sourceRef": null,
+      "externalId": "thu-growth-own-product",
+      "title": "From Job Work to Own Product: The Three Gates",
+      "day": "Thu",
+      "archetype": "growth",
+      "segment": null,
+      "slides": {
+        "slides": [
+          {
+            "no": 1,
+            "type": "cover",
+            "surface": "navy",
+            "kicker": "Growth Path",
+            "headline": "From job work to own product: the three gates",
+            "accent": "three gates",
+            "body": "Every job-work shop dreams of its own catalogue. Most attempts die at gate one.",
+            "source": null
+          },
+          {
+            "no": 2,
+            "type": "steps",
+            "surface": "paper",
+            "kicker": "The Gates",
+            "headline": null,
+            "accent": null,
+            "body": null,
+            "source": null,
+            "steps": [
+              { "i": "01", "t": "One customer who will co-develop and commit to a first order. Not a survey — a purchase order.", "mark": false },
+              { "i": "02", "t": "A costing that survives the owner leaving the room. Include tooling amortisation.", "mark": false },
+              { "i": "03", "t": "A service answer: who picks up the phone in year three when the part fails?", "mark": false }
+            ]
+          },
+          {
+            "no": 3,
+            "type": "point",
+            "surface": "paper",
+            "kicker": "The Trap",
+            "headline": "Own product is a different business, not a bigger one",
+            "accent": "different business",
+            "body": "Job work sells capacity. A product sells trust over years. The org chart, not the machine list, is what has to change.",
+            "source": null
+          },
+          {
+            "no": 4,
+            "type": "cta",
+            "surface": "navy",
+            "kicker": "Go Deeper",
+            "headline": "Map your product-readiness in one afternoon",
+            "accent": null,
+            "body": null,
+            "source": null,
+            "cta": { "label": "Get the checklist" }
+          },
+          {
+            "no": 5,
+            "type": "end",
+            "surface": "navy",
+            "kicker": "Northwind",
+            "headline": "Northwind",
+            "accent": null,
+            "body": "Growth systems for mid-market manufacturers.",
+            "source": null
+          }
+        ]
+      },
+      "theme": "cottagecore",
+      "layout": null,
+      "status": "draft",
+      "platform": null,
+      "formatIg": true,
+      "formatLi": true,
+      "postDate": null,
+      "scheduledOnPlatform": false,
+      "postUrlIg": null,
+      "postUrlLi": null,
+      "caption": null,
+      "hashtags": [],
+      "tags": [],
+      "source": "carousels-2026-08-week2.csv",
+      "sortOrder": 4,
+      "createdBy": "12",
+      "createdAt": "2026-08-10T05:50:00.000Z",
+      "updatedAt": "2026-08-10T05:50:00.000Z",
+      "deletedAt": null
+    },
+    {
+      "id": 5,
+      "orgId": "org-demo-1",
+      "companyId": 104,
+      "sourceRef": "hc-briefs/2026-08/workflow.md",
+      "externalId": "fri-workflow-quotation",
+      "title": "Five Approvals, One Excel: The Quotation Bottleneck",
+      "day": "Fri",
+      "archetype": "workflow",
+      "segment": "owner-led",
+      "slides": {
+        "slides": [
+          {
+            "no": 1,
+            "type": "cover",
+            "surface": "navy",
+            "kicker": "Workflow",
+            "headline": "Five approvals, one Excel: the quotation bottleneck",
+            "accent": "quotation bottleneck",
+            "body": "Your buyer decided in four days. Your quote took eleven.",
+            "source": null
+          },
+          {
+            "no": 2,
+            "type": "stat",
+            "surface": "paper",
+            "kicker": "The Number",
+            "headline": "11",
+            "accent": "days",
+            "body": "Median quote turnaround in owner-approved workflows we mapped. Shops that delegated a price band to sales: 2 days.",
+            "source": "workflow audits, FY26"
+          },
+          {
+            "no": 3,
+            "type": "point",
+            "surface": "paper",
+            "kicker": "The Fix",
+            "headline": "Delegate the band, not the price",
+            "accent": "the band",
+            "body": "The owner sets a floor and a walk-away. Sales quotes inside it same-day. Only exceptions climb the ladder.",
+            "source": null
+          },
+          {
+            "no": 4,
+            "type": "reflect",
+            "surface": "navy",
+            "kicker": "Ask Yourself",
+            "headline": "How many enquiries died waiting for your signature last quarter?",
+            "accent": "your signature",
+            "body": null,
+            "source": null
+          },
+          {
+            "no": 5,
+            "type": "end",
+            "surface": "navy",
+            "kicker": "Northwind",
+            "headline": "Northwind",
+            "accent": null,
+            "body": "Growth systems for mid-market manufacturers.",
+            "source": null
+          }
+        ]
+      },
+      "theme": "astro_attic",
+      "layout": null,
+      "status": "scheduled",
+      "platform": "instagram",
+      "formatIg": true,
+      "formatLi": false,
+      "postDate": "2026-08-14T00:00:00.000Z",
+      "scheduledOnPlatform": true,
+      "postUrlIg": null,
+      "postUrlLi": null,
+      "caption": "Your buyer decided in four days. Your quote took eleven.\n\nFive approvals, one Excel file, and an owner who signs every line. The fix is not a faster team. It is a delegation band: under Rs 2 lakh goes out without you.",
+      "hashtags": ["workflow","quotation","ownerledsme","nicheleaders"],
+      "tags": [],
+      "source": "carousels-2026-08-week2.csv",
+      "sortOrder": 5,
+      "createdBy": "12",
+      "createdAt": "2026-08-06T10:05:00.000Z",
+      "updatedAt": "2026-08-09T16:45:00.000Z",
+      "deletedAt": null
+    },
+    {
+      "id": 6,
+      "orgId": "org-demo-1",
+      "companyId": null,
+      "sourceRef": "hc-briefs/2026-07/engine.md",
+      "externalId": "mon-engine-oee-dashboard",
+      "title": "OEE Is Not a Dashboard Number",
+      "day": "Mon",
+      "archetype": "engine",
+      "segment": "precision-machining",
+      "slides": {
+        "slides": [
+          {
+            "no": 1,
+            "type": "cover",
+            "surface": "navy",
+            "kicker": "Operating Engine",
+            "headline": "OEE is not a dashboard number",
+            "accent": "dashboard number",
+            "body": "Superseded by the August engine series. Kept for reference.",
+            "source": null
+          },
+          {
+            "no": 2,
+            "type": "point",
+            "surface": "paper",
+            "kicker": "The Point",
+            "headline": "A metric nobody argues about is a metric nobody uses",
+            "accent": "nobody uses",
+            "body": "If your morning meeting never fights over yesterday's OEE, the number is decoration.",
+            "source": null
+          },
+          {
+            "no": 3,
+            "type": "end",
+            "surface": "navy",
+            "kicker": "Northwind",
+            "headline": "Northwind",
+            "accent": null,
+            "body": "Growth systems for mid-market manufacturers.",
+            "source": null
+          }
+        ]
+      },
+      "theme": "noir",
+      "layout": null,
+      "status": "archived",
+      "platform": "both",
+      "formatIg": true,
+      "formatLi": true,
+      "postDate": "2026-07-06T00:00:00.000Z",
+      "scheduledOnPlatform": true,
+      "postUrlIg": "https://www.instagram.com/p/DEMOPOST0001/",
+      "postUrlLi": "https://www.linkedin.com/posts/northwind-growth_oee-activity-7215990117362176000-Kp2r",
+      "caption": "OEE is not a dashboard number.\n\nIt is three questions your shift supervisor should answer without opening a screen: what stopped, for how long, and who knew first.",
+      "hashtags": ["operatingengine","shopfloor","precisionmachining"],
+      "tags": [],
+      "source": "carousels-2026-07.csv",
+      "sortOrder": 6,
+      "createdBy": "12",
+      "createdAt": "2026-06-29T08:00:00.000Z",
+      "updatedAt": "2026-07-30T12:00:00.000Z",
+      "deletedAt": null
+    },
+    {
+      "id": 7,
+      "orgId": "org-demo-1",
+      "companyId": null,
+      "sourceRef": "hc-briefs/2026-08/growth-dealer-margin.md",
+      "externalId": "thu-growth-dealer-margin",
+      "title": "The Dealer Margin You Never Renegotiated",
+      "day": "Thu",
+      "archetype": "growth",
+      "segment": "owner-led",
+      "slides": {
+        "slides": [
+          {
+            "no": 1,
+            "type": "cover",
+            "surface": "navy",
+            "kicker": "Growth",
+            "headline": "The Dealer Margin You Never Renegotiated",
+            "accent": "Never Renegotiated",
+            "body": "Agreed in 2011. Reviewed since: never.",
+            "source": null
+          },
+          {
+            "no": 2,
+            "type": "stat",
+            "surface": "paper",
+            "kicker": "The Number",
+            "headline": "18",
+            "accent": "%",
+            "body": "of invoice value leaves as channel margin on your highest-volume SKU.",
+            "source": "Cohort benchmark, 14 units, FY26"
+          },
+          {
+            "no": 3,
+            "type": "point",
+            "surface": "paper",
+            "kicker": "The Shift",
+            "headline": "Margin is a price you agreed once, not a law of physics.",
+            "accent": "not a law of physics",
+            "body": "The dealer who set that number was negotiating against a smaller you. Your order book has moved. The rate has not.",
+            "source": null
+          },
+          {
+            "no": 4,
+            "type": "end",
+            "surface": "navy",
+            "kicker": null,
+            "headline": "Northwind",
+            "accent": null,
+            "body": "Growth systems for mid-market manufacturers.",
+            "source": null
+          }
+        ]
+      },
+      "theme": "y2k_retro",
+      "layout": null,
+      "status": "draft",
+      "platform": null,
+      "formatIg": true,
+      "formatLi": true,
+      "postDate": null,
+      "scheduledOnPlatform": false,
+      "postUrlIg": null,
+      "postUrlLi": null,
+      "caption": null,
+      "hashtags": [],
+      "tags": [],
+      "source": "carousels-2026-08-week3.csv",
+      "sortOrder": 7,
+      "createdBy": "12",
+      "createdAt": "2026-08-11T07:15:00.000Z",
+      "updatedAt": "2026-08-12T09:40:00.000Z",
+      "deletedAt": "2026-08-13T11:20:00.000Z"
+    },
+    {
+      "id": 8,
+      "orgId": "org-demo-1",
+      "companyId": null,
+      "sourceRef": "hc-briefs/2026-07/market-catalogue.md",
+      "externalId": "tue-market-catalogue-gap",
+      "title": "Your Catalogue Answers a Question Nobody Asked",
+      "day": "Tue",
+      "archetype": "market",
+      "segment": "export-manufacturing",
+      "slides": {
+        "slides": [
+          {
+            "no": 1,
+            "type": "cover",
+            "surface": "navy",
+            "kicker": "Market Access",
+            "headline": "Your Catalogue Answers a Question Nobody Asked",
+            "accent": "Nobody Asked",
+            "body": "The buyer arrived with a drawing. You sent a product family.",
+            "source": null
+          },
+          {
+            "no": 2,
+            "type": "point",
+            "surface": "paper",
+            "kicker": "The Gap",
+            "headline": "Buyers search for a tolerance band. You publish a product range.",
+            "accent": "a tolerance band",
+            "body": "Every enquiry that dies in week one dies the same way: the buyer could not find their spec in your language.",
+            "source": null
+          },
+          {
+            "no": 3,
+            "type": "steps",
+            "surface": "paper",
+            "kicker": "Fix It",
+            "headline": null,
+            "accent": null,
+            "body": null,
+            "source": null,
+            "steps": [
+              { "i": "01", "t": "Pull the last 40 RFQs and list the specs the buyer led with.", "mark": false },
+              { "i": "02", "t": "Re-title every catalogue page with that spec, not your SKU code.", "mark": false },
+              { "i": "03", "t": "Publish the tolerance band on page one. It is the only filter that matters.", "mark": true }
+            ]
+          },
+          {
+            "no": 4,
+            "type": "end",
+            "surface": "navy",
+            "kicker": null,
+            "headline": "Northwind",
+            "accent": null,
+            "body": "Growth systems for mid-market manufacturers.",
+            "source": null
+          }
+        ]
+      },
+      "theme": "wabi_sabi",
+      "layout": null,
+      "status": "ready",
+      "platform": null,
+      "formatIg": true,
+      "formatLi": true,
+      "postDate": null,
+      "scheduledOnPlatform": false,
+      "postUrlIg": null,
+      "postUrlLi": null,
+      "caption": null,
+      "hashtags": [],
+      "tags": [],
+      "source": "carousels-2026-07-week4.csv",
+      "sortOrder": 8,
+      "createdBy": "12",
+      "createdAt": "2026-07-20T06:30:00.000Z",
+      "updatedAt": "2026-07-22T10:05:00.000Z",
+      "deletedAt": "2026-07-24T08:00:00.000Z"
+    }
+  ]
+}

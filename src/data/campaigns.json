@@ -1,0 +1,199 @@
+{
+  "campaigns": [
+    {
+      "id": 1,
+      "orgId": 1,
+      "name": "July 2026 - Lead Generation",
+      "kpiBasket": "revenue",
+      "kpiTopic": "lead_generation",
+      "subject": "Where do your next 20 enquiries come from?",
+      "blogUrl": "/blog/lead-generation-engine",
+      "filterCriteria": {
+        "currentMainStage": ["lead", "mql", "sql", "opportunity", "customer"]
+      },
+      "status": "sent",
+      "sentAt": "2026-07-21T09:30:00.000Z",
+      "createdAt": "2026-07-18T06:00:00.000Z",
+      "_count": { "recipients": 5, "engagements": 4 },
+      "clickedCount": 3
+    },
+    {
+      "id": 2,
+      "orgId": 1,
+      "name": "August 2026 - TAT & Quality",
+      "kpiBasket": "operations",
+      "kpiTopic": "tat",
+      "subject": "Eleven days to quote is a lost order",
+      "blogUrl": "/blog/quotation-tat",
+      "filterCriteria": { "poolStatus": "allocated" },
+      "status": "sent",
+      "sentAt": "2026-08-05T10:00:00.000Z",
+      "createdAt": "2026-08-01T07:20:00.000Z",
+      "_count": { "recipients": 2, "engagements": 1 },
+      "clickedCount": 1
+    },
+    {
+      "id": 3,
+      "orgId": 1,
+      "name": "August 2026 - Sales Conversion",
+      "kpiBasket": "revenue",
+      "kpiTopic": "sales_conversion",
+      "subject": null,
+      "blogUrl": "/blog/sales-conversion-ownership",
+      "filterCriteria": { "currentMainStage": ["sql", "opportunity"] },
+      "status": "draft",
+      "sentAt": null,
+      "createdAt": "2026-08-08T11:45:00.000Z",
+      "_count": { "recipients": 0, "engagements": 0 }
+    },
+    {
+      "id": 4,
+      "orgId": 1,
+      "name": "September 2026 - CSAT & NPS",
+      "kpiBasket": "growth",
+      "kpiTopic": "csat_nps",
+      "subject": "Does your best customer know they are your best customer?",
+      "blogUrl": null,
+      "filterCriteria": null,
+      "status": "draft",
+      "sentAt": null,
+      "createdAt": "2026-08-10T09:10:00.000Z",
+      "_count": { "recipients": 0, "engagements": 0 }
+    }
+  ],
+  "contacts": [
+    {
+      "id": 201,
+      "name": "Ramesh Iyer",
+      "email": "ramesh.iyer@suvarnagears.example",
+      "companyId": 101,
+      "companyName": "Suvarna Gears Pvt Ltd",
+      "currentMainStage": "sql",
+      "poolStatus": "allocated",
+      "tags": ["machining", "export"],
+      "assignedTo": "12"
+    },
+    {
+      "id": 202,
+      "name": "Anita Deshpande",
+      "email": "anita.d@meghdootpolymers.example",
+      "companyId": 102,
+      "companyName": "Meghdoot Polymers",
+      "currentMainStage": "mql",
+      "poolStatus": "follow_up",
+      "tags": ["polymers"],
+      "assignedTo": "12"
+    },
+    {
+      "id": 203,
+      "name": "Vikram Rathod",
+      "email": "vikram@triconecastings.example",
+      "companyId": 103,
+      "companyName": "Tricone Castings",
+      "currentMainStage": "lead",
+      "poolStatus": "dialled",
+      "tags": ["castings", "export"],
+      "assignedTo": "15"
+    },
+    {
+      "id": 204,
+      "name": "Sunita Patil",
+      "email": "sunita.patil@arkafiltration.example",
+      "companyId": 104,
+      "companyName": "Arka Filtration Systems",
+      "currentMainStage": "opportunity",
+      "poolStatus": "high_value",
+      "tags": ["filtration"],
+      "assignedTo": "12"
+    },
+    {
+      "id": 205,
+      "name": "Mohan Reddy",
+      "email": "mohan.reddy@vajracnc.example",
+      "companyId": 105,
+      "companyName": "Vajra CNC Works",
+      "currentMainStage": "customer",
+      "poolStatus": "allocated",
+      "tags": ["machining"],
+      "assignedTo": "15"
+    },
+    {
+      "id": 206,
+      "name": "Farida Khan",
+      "email": "farida@nirmaanfasteners.example",
+      "companyId": 106,
+      "companyName": "Nirmaan Fasteners",
+      "currentMainStage": "subscriber",
+      "poolStatus": "unallocated",
+      "tags": ["fasteners"],
+      "assignedTo": null
+    },
+    {
+      "id": 207,
+      "name": "Joseph Varghese",
+      "email": "joseph@malanadpumps.example",
+      "companyId": 107,
+      "companyName": "Malanad Pumps",
+      "currentMainStage": "contact",
+      "poolStatus": "unallocated",
+      "tags": ["pumps"],
+      "assignedTo": null
+    },
+    {
+      "id": 208,
+      "name": "Priya Nair",
+      "email": "priya.nair@shaktiextrusions.example",
+      "companyId": 108,
+      "companyName": "Shakti Extrusions",
+      "currentMainStage": "evangelist",
+      "poolStatus": "high_value",
+      "tags": ["polymers", "export"],
+      "assignedTo": "12"
+    }
+  ],
+  "recipients": {
+    "1": [201, 202, 203, 204, 205],
+    "2": [201, 205]
+  },
+  "engagements": {
+    "1": [
+      {
+        "contactId": 201,
+        "clickedAt": "2026-07-21T14:05:00.000Z",
+        "timeSpentSeconds": 300,
+        "scrollDepthPercent": 92,
+        "sectionsViewed": ["intro", "framework", "case-study", "cta"]
+      },
+      {
+        "contactId": 202,
+        "clickedAt": "2026-07-22T08:40:00.000Z",
+        "timeSpentSeconds": 45,
+        "scrollDepthPercent": 40,
+        "sectionsViewed": ["intro"]
+      },
+      {
+        "contactId": 204,
+        "clickedAt": "2026-07-21T16:20:00.000Z",
+        "timeSpentSeconds": 95,
+        "scrollDepthPercent": 82,
+        "sectionsViewed": ["intro", "framework", "cta"]
+      },
+      {
+        "contactId": 205,
+        "clickedAt": null,
+        "timeSpentSeconds": 210,
+        "scrollDepthPercent": 65,
+        "sectionsViewed": ["intro", "framework"]
+      }
+    ],
+    "2": [
+      {
+        "contactId": 201,
+        "clickedAt": "2026-08-05T13:15:00.000Z",
+        "timeSpentSeconds": 400,
+        "scrollDepthPercent": 95,
+        "sectionsViewed": ["intro", "diagnosis", "playbook", "cta"]
+      }
+    ]
+  }
+}
